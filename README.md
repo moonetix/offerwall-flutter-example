@@ -5,14 +5,13 @@
 [![CI](https://github.com/moonetix/offerwall-flutter-example/actions/workflows/ci.yml/badge.svg)](https://github.com/moonetix/offerwall-flutter-example/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Docs](https://img.shields.io/badge/docs-Flutter%20SDK-004ABB)](https://docs.moonetix.com/flutter-sdk)
-[![Get keys](https://img.shields.io/badge/get%20keys-moonetix.com-004ABB)](https://moonetix.com/register?from=github-offerwall-flutter-example)
 [![moonetix_offerwall 2.0.1](https://img.shields.io/badge/moonetix__offerwall-2.0.1-02569B)](https://moonetix.com/integrations/flutter)
 [![Flutter 3.27+](https://img.shields.io/badge/flutter-3.27%2B-02569B)](https://moonetix.com/academy/integrations/flutter-offerwall)
 [![Server: zero dependencies](https://img.shields.io/badge/server-zero%20dependencies-brightgreen)](https://moonetix.com/industries/apps)
 
 An Android and iOS app built with the [Moonetix](https://moonetix.com) `moonetix_offerwall` plugin, plus a Node.js server in `server/`. Moonetix is an affiliate network: your users earn your own currency by completing offers, and you earn per completed offer. The app holds no key. Your server creates a single-use session for the signed-in user, and only your server changes balances.
 
-> **Get your App ID and keys: sign up free at https://moonetix.com/register?from=github-offerwall-flutter-example**
+> To run it you need your Moonetix App ID and keys: see [Get started](#get-started).
 
 ## What it covers
 
@@ -193,7 +192,7 @@ The widget tests replace the native SDK with a fake `MoonetixPlatform` and your 
 
 ## Get started
 
-**Get your App ID and keys: sign up free at https://moonetix.com/register?from=github-offerwall-flutter-example**
+Get your App ID and keys: sign up free at https://moonetix.com/register?from=github-offerwall-flutter-example
 
 Every publisher application is reviewed by hand. Once you are approved, add your app, set your currency name and rate, and paste the keys into `config.json` and `server/.env`.
 
