@@ -68,7 +68,7 @@ flutter run --dart-define-from-file=config.json
 
 1. Copy the App ID from the top of your offerwall's settings page into `config.json`.
 2. Copy the API key from the API page into `server/.env` as `MOONETIX_API_KEY`.
-3. On the Postback page, copy the postback secret key into `server/.env` as `MOONETIX_POSTBACK_KEY`, and save this postback URL:
+3. In the Postback section of your offerwall, copy the postback secret key into `server/.env` as `MOONETIX_POSTBACK_KEY`, and save this postback URL:
 
 ```
 https://YOUR_HOST/moonetix/postback?user={user_id}&tx={transaction_id}&event={event_id}&status={status}&reward={reward}&payout={payout}&offer={offer_name}&hash={hash}
@@ -165,7 +165,7 @@ The widget tests replace the native SDK with a fake `MoonetixPlatform` and your 
 
 1. Run the app on an Android phone, an iPhone, or the iOS Simulator, and create a test account. It gets user ID `1` on a fresh database.
 2. Tap Earn coins. The offerwall opens in a native screen. Check that an offer opens in the store or the browser, and that back and close return to the app.
-3. In the dashboard, open Offerwalls, your offerwall, Integration, and click **Send a test postback** with user ID `1` and status 1. You can also send one from the Postback page. Close the offerwall or pull to refresh: the balance goes up once.
+3. In the dashboard, open Offerwalls, your offerwall, Integration, and click **Send a test postback** with user ID `1` and status 1. You can also send one from the Postback section. Close the offerwall or pull to refresh: the balance goes up once.
 4. A status 2 test uses a new `test_` transaction ID that was never credited, so the server answers 200 and changes nothing. Every attempt is listed under Reports, Postbacks.
 5. Test from a normal home or mobile connection. On a VPN or a cloud test device the offerwall shows a block page such as VPN detected.
 6. Remove test rewards from your test accounts before launch.
@@ -179,7 +179,7 @@ The widget tests replace the native SDK with a fake `MoonetixPlatform` and your 
 | "The offerwall is not available right now." and the server logs `moonetix session failed {"status":401,"error":"invalid_api_key"}` | `MOONETIX_API_KEY` is wrong. Every Moonetix failure except 403 reaches the app as 503 `offerwall_unavailable`. |
 | Same message, server logs status 403 | `app_not_live` (app paused or not approved yet) or `user_blocked`. Do not retry. |
 | Log shows `invalidAppId` | `MOONETIX_APP_ID` in `config.json` is not the 24-character App ID, or the app was started without `--dart-define-from-file=config.json`. |
-| Postback answers 403 `invalid hash` | `MOONETIX_POSTBACK_KEY` does not match the Postback page. |
+| Postback answers 403 `invalid hash` | `MOONETIX_POSTBACK_KEY` does not match the key in the Postback section of your offerwall. |
 
 ## Learn more
 
